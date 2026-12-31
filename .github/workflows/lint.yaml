@@ -17,6 +17,6 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: 🚀 Run Home Assistant Add-on Lint
-        uses: frenck/action-addon-linter@479f4f053b96ed00a83ce2c7d8f858e22475aa98 # v2.21.3
+        uses: frenck/action-addon-linter@95b30c46a7dce97b6fcf8ac4b0eee296b95fedec # v3.0.0
         with:
           path: "./"
